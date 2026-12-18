@@ -1,0 +1,15 @@
+dataset:
+  name: abide_pcp
+  pipeline: cpac
+  derivative: rois_aal
+  quality_checked: false
+  cache_path: data/abide_aal_corr.npz
+
+cv:
+  n_splits: 10
+  seed: 42
+
+small_sites:
+  min_subjects: 30
+  # All 20 ABIDE sites have >=26 subjects and >=12 per class; keep all for LOSO, flag <30, report pooled + per-site.
+  policy: keep_and_flag

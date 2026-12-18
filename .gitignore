@@ -1,0 +1,19 @@
+# Virtual environments
+.venv/
+venv/
+
+# Datasets and large downloads
+data/
+nilearn_data/
+
+# Experiment outputs and logs
+results/
+wandb/
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
